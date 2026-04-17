@@ -1,0 +1,22 @@
+body {
+  border-style: solid;
+  border-width: 3px;
+  font-size: 1.2em;
+  line-height: 1em;
+  background-color: #ffffcc;
+}
+nombre10 {
+  border-style: dotted;
+  border-color: #66cccc;
+}
+a {
+  padding: 10px;
+  background-color: #ccccff;
+  text-decoration: none;
+}
+a:hover {
+  color: red;
+}
+table {
+  background-color: #ff99ff;
+}
